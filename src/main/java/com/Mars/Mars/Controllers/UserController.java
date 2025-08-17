@@ -21,9 +21,4 @@ public class UserController {
             return "";
         return user.getName();
     }
-
-    @PostMapping("/create")
-    public void createUser(){
-
-    }
 }
