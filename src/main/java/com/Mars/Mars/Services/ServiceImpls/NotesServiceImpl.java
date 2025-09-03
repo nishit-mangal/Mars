@@ -24,7 +24,7 @@ public class NotesServiceImpl implements NotesService {
             notesRepository.save(note);
 
             response.setSuccess(true);
-            response.setMessage("Note created/updated successfully.");
+            response.setMessage("Note created successfully.");
             return  response;
         }catch(Exception ex){
             return null;
